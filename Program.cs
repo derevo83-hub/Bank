@@ -25,6 +25,11 @@ namespace ConsoleBankD
             string temp;
             int countDays;
 
+            //оформление консоли
+            Console.Title = "Банковская задача";
+            Console.ForegroundColor = ConsoleColor.Yellow;
+            Console.BackgroundColor = ConsoleColor.DarkGreen;
+            Console.Clear();
             //Ввод данных с клавиатуры
             summa = 0;
             Console.Write("Введите сумму вклада: "); //монитор
@@ -39,6 +44,7 @@ namespace ConsoleBankD
             {
 
                 //обработка возможного сбоя
+                Console.ForegroundColor= ConsoleColor.Red;
                 Console.WriteLine("Вы ошиблись при сумме ввода счета. Приложение будет завершено");
                 Console.ReadKey();
                 //return;
